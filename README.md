@@ -12,7 +12,7 @@ Step-by-step protocols for data collection and script use are on protocols.io:
 https://dx.doi.org/10.17504/protocols.io.kxygxy8nwl8j/v1
 
 # Updated versions of these scripts
-The scripts here are kept as they were for Anderson et al. (2024), so the analyses in the paper can be reproduced. Updated versions are maintained at https://github.com/enwudz/mycode. They include automatic, size-aware tracking with a tracking confidence for each frame, a single plotting window, a batch menu for the whole pipeline, and a user guide.
+The scripts here are kept as they were for Anderson et al. (2024), so the analyses in the paper can be reproduced. Updated versions are maintained at https://github.com/enwudz/crittergait. They include automatic, size-aware tracking with a tracking confidence for each frame, a single plotting window, a batch menu for the whole pipeline, and a user guide.
 
 ---
 
